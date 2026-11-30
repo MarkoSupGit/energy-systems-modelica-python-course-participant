@@ -1,6 +1,7 @@
 ---
 title: "Session 0 — Python 101 for the course"
 subtitle: "Dynamic Modelling, Modelica and Techno-Economic Optimization of Energy Systems"
+Marco
 ---
 
 # What Session 0 is
